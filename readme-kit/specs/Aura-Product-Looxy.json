@@ -1,0 +1,32 @@
+{
+ "title": "Looxy",
+ "tagline": "ИИ-стилист из своего шкафа: сайт учеников Данилы и Алисы на looxy.app, вход, гардероб с метками sustainability и versatility, сообщество образов, админка.",
+ "badges": [
+  {
+   "label": "Next.js",
+   "message": "15",
+   "color": "000000",
+   "logo": "nextdotjs"
+  },
+  {
+   "label": "PostgreSQL",
+   "message": "Neon",
+   "color": "4169E1",
+   "logo": "postgresql"
+  },
+  {
+   "label": "AWS",
+   "message": "App Runner",
+   "color": "FF9900",
+   "logo": "amazonwebservices"
+  },
+  {
+   "label": "Prod",
+   "message": "looxy.app",
+   "color": "13445d",
+   "href": "https://looxy.app"
+  }
+ ],
+ "body": "replace",
+ "body_md": "Looxy, проект учеников Данилы и Алисы: ИИ-стилист, который начинает с твоего собственного шкафа. На `looxy.app` их сайт `couron/looksy-site` один в один (свайпы образов, каталог, магазины рядом), сверху вход, шкаф, сообщество и страница миссии. Интерфейс на английском.\n\n## Как устроено\n\n| Адрес | Что там | Откуда |\n|---|---|---|\n| `looxy.app` | Сайт ребят без изменений + `/mission`, `/community`, `/privacy`, `/terms` | `scripts/fetch-looksy.sh` тянет HEAD `couron/looksy-site` при каждой сборке |\n| `product.looxy.app` | Вход (код на почту, пароль, Google, Apple), My Closet, профиль, админка | этот репо, noindex |\n\n- Подменены ровно два их файла: `assets/js/account.js` (наш вход и синк прогресса вместо Firebase) и `firebase-config.js` (`looxy/overrides/`).\n- Автосинк: `.github/workflows/looksy-sync.yml` раз в час сверяет их HEAD с `/api/health` (`looksy`) и запускает Deploy.\n- Шкаф: вещи с фото, ИИ-разбор фото и бирки, метки sustainability (по составу) и versatility (сколько пар собирается), образы, «чего не хватает» из их каталога.\n- Community: образы из своих вещей, лайки, репосты, жалобы (3 жалобы прячут пост до решения админа).\n- Админка `/admin`: Overview, Users (приглашения, роли), Community, Closets, Site texts, Emails, AI stylist.\n\n## Стек\n\nNext.js 15 (форк `Aura-Product-Starter`), Drizzle + Neon (`small-block-02096113`), App Runner, письма Resend, ИИ через свой ключ OpenRouter `gg/looxy` с капом. Секреты в бандле `gg/looxy/app`.\n\n## Локально\n\n```bash\nnpm ci\nbash scripts/fetch-looksy.sh\nnpm run build && node scripts/smoke-local.mjs\n```\n"
+}
