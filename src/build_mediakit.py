@@ -374,7 +374,7 @@ def build_files(manifest):
     s, size = gen_wide("og", 1200, 630, .6, TEMPL["og"])
     add("og", write("press/og-mediakit.svg", s), size, ("Превью ссылки на медиакит", "Media kit link preview"))
     copy(ROOT / "assets/gigi/gigi-mascot.png", "graphics/gigi-mascot.png")
-    for f in sorted((ROOT / "assets/press").glob("lev-avdoshin-*.jpg")):  # старая обложка пресс-кита не по дизайн-коду
+    for f in sorted((ROOT / "assets/press").glob("*.jpg")):  # фото со страницы global-generations.com/lev-avdoshin
         copy(f, f"press/{f.name}")
     md = [f"# Global Generation: тексты и цифры для партнёров ({C.UPDATED})\n",
           "## О компании (RU)\n", C.ABOUT_SHORT[0], "", C.ABOUT_LONG[0], "", C.FOUNDER[0], "",
@@ -769,8 +769,7 @@ def page(reg, favs):
         f'<figure class="card q" data-q="{esc((tp + " " + qq).lower())}"><figcaption>{esc(tp)}</figcaption><blockquote id="q{i}">{esc(qq)}</blockquote>'
         f'<button class="cpb" data-copy="q{i}">{icon("copy", 14)}{t("Скопировать", "Copy")}</button></figure>' for i, (tp, qq) in enumerate(C.QUOTES)) + "</div></section>")
     H.append(sec("photos", t("Фото основателя", "Founder photos"), t(C.FOUNDER[0], C.FOUNDER[1])))
-    H.append('<div class="grid g3">' + shot("press/lev-avdoshin-library.jpg", ("Лев Авдошин, библиотека", "Lev Avdoshin, library"), "JPG · 720×720", "фото photo", "cover", "JPG")
-             + shot("press/lev-avdoshin-portrait.jpg", ("Лев Авдошин, портрет", "Lev Avdoshin, portrait"), "JPG · 700×700", "фото photo", "cover", "JPG")
+    H.append('<div class="grid g3">' + shot("press/lev-avdoshin-nyc.jpg", ("Лев Авдошин, Нью-Йорк", "Lev Avdoshin, New York"), "JPG · 800×800", "фото photo основатель founder", "cover", "JPG")
              + shot("press/og-mediakit.png", ("Превью ссылки на медиакит", "Media kit link preview"), "PNG · 1200×630", "og превью preview", "contain")
              + "</div></section>")
     H.append(sec("contact", t("Контакт", "Contact")) +
