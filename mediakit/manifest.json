@@ -13,12 +13,254 @@
    {
     "svg": "logo/global-generation-mark.svg",
     "png": "logo/global-generation-mark.png"
-   }
-  ],
-  "icons": [
+   },
    {
     "svg": "logo/global-generation-app-icon.svg",
     "png": "logo/global-generation-app-icon.png"
+   }
+  ],
+  "lockups": [
+   {
+    "svg": "services/lockups/akb-navy.svg",
+    "png": "services/lockups/akb-navy.png"
+   },
+   {
+    "svg": "services/lockups/akb-white.svg",
+    "png": "services/lockups/akb-white.png"
+   },
+   {
+    "svg": "services/lockups/pulse-navy.svg",
+    "png": "services/lockups/pulse-navy.png"
+   },
+   {
+    "svg": "services/lockups/pulse-white.svg",
+    "png": "services/lockups/pulse-white.png"
+   },
+   {
+    "svg": "services/lockups/cabinet-navy.svg",
+    "png": "services/lockups/cabinet-navy.png"
+   },
+   {
+    "svg": "services/lockups/cabinet-white.svg",
+    "png": "services/lockups/cabinet-white.png"
+   },
+   {
+    "svg": "services/lockups/portal-navy.svg",
+    "png": "services/lockups/portal-navy.png"
+   },
+   {
+    "svg": "services/lockups/portal-white.svg",
+    "png": "services/lockups/portal-white.png"
+   },
+   {
+    "svg": "services/lockups/apply-navy.svg",
+    "png": "services/lockups/apply-navy.png"
+   },
+   {
+    "svg": "services/lockups/apply-white.svg",
+    "png": "services/lockups/apply-white.png"
+   },
+   {
+    "svg": "services/lockups/deck-navy.svg",
+    "png": "services/lockups/deck-navy.png"
+   },
+   {
+    "svg": "services/lockups/deck-white.svg",
+    "png": "services/lockups/deck-white.png"
+   },
+   {
+    "svg": "services/lockups/notetaker-navy.svg",
+    "png": "services/lockups/notetaker-navy.png"
+   },
+   {
+    "svg": "services/lockups/notetaker-white.svg",
+    "png": "services/lockups/notetaker-white.png"
+   },
+   {
+    "svg": "services/lockups/careers-navy.svg",
+    "png": "services/lockups/careers-navy.png"
+   },
+   {
+    "svg": "services/lockups/careers-white.svg",
+    "png": "services/lockups/careers-white.png"
+   },
+   {
+    "svg": "services/lockups/covers-navy.svg",
+    "png": "services/lockups/covers-navy.png"
+   },
+   {
+    "svg": "services/lockups/covers-white.svg",
+    "png": "services/lockups/covers-white.png"
+   },
+   {
+    "svg": "services/lockups/merch-navy.svg",
+    "png": "services/lockups/merch-navy.png"
+   },
+   {
+    "svg": "services/lockups/merch-white.svg",
+    "png": "services/lockups/merch-white.png"
+   },
+   {
+    "svg": "services/lockups/task-navy.svg",
+    "png": "services/lockups/task-navy.png"
+   },
+   {
+    "svg": "services/lockups/task-white.svg",
+    "png": "services/lockups/task-white.png"
+   },
+   {
+    "svg": "services/lockups/legal-navy.svg",
+    "png": "services/lockups/legal-navy.png"
+   },
+   {
+    "svg": "services/lockups/legal-white.svg",
+    "png": "services/lockups/legal-white.png"
+   },
+   {
+    "svg": "services/lockups/accounting-navy.svg",
+    "png": "services/lockups/accounting-navy.png"
+   },
+   {
+    "svg": "services/lockups/accounting-white.svg",
+    "png": "services/lockups/accounting-white.png"
+   },
+   {
+    "svg": "services/lockups/onboarding-navy.svg",
+    "png": "services/lockups/onboarding-navy.png"
+   },
+   {
+    "svg": "services/lockups/onboarding-white.svg",
+    "png": "services/lockups/onboarding-white.png"
+   },
+   {
+    "svg": "services/lockups/reporter-navy.svg",
+    "png": "services/lockups/reporter-navy.png"
+   },
+   {
+    "svg": "services/lockups/reporter-white.svg",
+    "png": "services/lockups/reporter-white.png"
+   },
+   {
+    "svg": "services/lockups/levauth-navy.svg",
+    "png": "services/lockups/levauth-navy.png"
+   },
+   {
+    "svg": "services/lockups/levauth-white.svg",
+    "png": "services/lockups/levauth-white.png"
+   },
+   {
+    "svg": "services/lockups/strategy-navy.svg",
+    "png": "services/lockups/strategy-navy.png"
+   },
+   {
+    "svg": "services/lockups/strategy-white.svg",
+    "png": "services/lockups/strategy-white.png"
+   },
+   {
+    "svg": "services/lockups/llm-navy.svg",
+    "png": "services/lockups/llm-navy.png"
+   },
+   {
+    "svg": "services/lockups/llm-white.svg",
+    "png": "services/lockups/llm-white.png"
+   },
+   {
+    "svg": "services/lockups/production-navy.svg",
+    "png": "services/lockups/production-navy.png"
+   },
+   {
+    "svg": "services/lockups/production-white.svg",
+    "png": "services/lockups/production-white.png"
+   },
+   {
+    "svg": "services/lockups/studio-navy.svg",
+    "png": "services/lockups/studio-navy.png"
+   },
+   {
+    "svg": "services/lockups/studio-white.svg",
+    "png": "services/lockups/studio-white.png"
+   },
+   {
+    "svg": "services/lockups/scripts-navy.svg",
+    "png": "services/lockups/scripts-navy.png"
+   },
+   {
+    "svg": "services/lockups/scripts-white.svg",
+    "png": "services/lockups/scripts-white.png"
+   },
+   {
+    "svg": "services/lockups/youtube-navy.svg",
+    "png": "services/lockups/youtube-navy.png"
+   },
+   {
+    "svg": "services/lockups/youtube-white.svg",
+    "png": "services/lockups/youtube-white.png"
+   },
+   {
+    "svg": "services/lockups/infracost-navy.svg",
+    "png": "services/lockups/infracost-navy.png"
+   },
+   {
+    "svg": "services/lockups/infracost-white.svg",
+    "png": "services/lockups/infracost-white.png"
+   },
+   {
+    "svg": "services/lockups/paid-navy.svg",
+    "png": "services/lockups/paid-navy.png"
+   },
+   {
+    "svg": "services/lockups/paid-white.svg",
+    "png": "services/lockups/paid-white.png"
+   },
+   {
+    "svg": "services/lockups/publisher-navy.svg",
+    "png": "services/lockups/publisher-navy.png"
+   },
+   {
+    "svg": "services/lockups/publisher-white.svg",
+    "png": "services/lockups/publisher-white.png"
+   },
+   {
+    "svg": "services/lockups/guide-navy.svg",
+    "png": "services/lockups/guide-navy.png"
+   },
+   {
+    "svg": "services/lockups/guide-white.svg",
+    "png": "services/lockups/guide-white.png"
+   },
+   {
+    "svg": "services/lockups/crmchats-navy.svg",
+    "png": "services/lockups/crmchats-navy.png"
+   },
+   {
+    "svg": "services/lockups/crmchats-white.svg",
+    "png": "services/lockups/crmchats-white.png"
+   },
+   {
+    "svg": "services/lockups/team-navy.svg",
+    "png": "services/lockups/team-navy.png"
+   },
+   {
+    "svg": "services/lockups/team-white.svg",
+    "png": "services/lockups/team-white.png"
+   }
+  ],
+  "ggid": [
+   {
+    "svg": "gg-id/gg-id-pill.svg",
+    "png": "gg-id/gg-id-pill.png"
+   },
+   {
+    "svg": "gg-id/gg-id-pill-dark.svg",
+    "png": "gg-id/gg-id-pill-dark.png"
+   },
+   {
+    "svg": "gg-id/gg-id-icon.svg",
+    "png": "gg-id/gg-id-icon.png"
+   },
+   {
+    "svg": "gg-id/gg-id-app-icon.svg",
+    "png": "gg-id/gg-id-app-icon.png"
    }
   ],
   "cobrand": [
@@ -91,14 +333,10 @@
     "png": "templates/og-en.png"
    }
   ],
-  "backgrounds": [
+  "og": [
    {
-    "svg": "graphics/background-navy.svg",
-    "png": "graphics/background-navy.png"
-   },
-   {
-    "svg": "graphics/background-light.svg",
-    "png": "graphics/background-light.png"
+    "svg": "press/og-mediakit.svg",
+    "png": "press/og-mediakit.png"
    }
   ]
  }
