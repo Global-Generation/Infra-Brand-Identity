@@ -77,6 +77,16 @@ uv run --with playwright python src/check_gg_id_stage.py --browser   # GG ID: с
 
 Правки дизайна - в `src/template.html`, потом сборка и `check.py`. Новый сервис: строка в `SERVICES` в `src/build_favicon_variants.py` (контур + пиктограмма в `pictogram()`), строка в `SERVICES` внутри `template.html` и в `manifest.json`, затем две команды фавиконов выше и `build.py`.
 
+## Медиакит для партнёров (mediakit/)
+
+Бренд-портал в формате Lingo для партнёров и прессы: логотипы, поле и размер, цвета, шрифт, «так нельзя», иконка, Джи-джи, фоны, ко-брендинг (локап и бейдж партнёра), шаблоны постов, сторис, слайдов и превью ссылок (RU и EN), цифры, тексты о компании, письма партнёрам, пресса, голос бренда. Те же правила действуют для нашего маркетинга.
+
+- Адрес: `global-generations.com/mediakit/kit/`, вход с `/mediakit` по общему паролю партнёров (секрет `gg/mediakit/partner-password`, замок CloudFront Function `gg-mediakit-gate` в Web-Main-Site `build/infra/mediakit-gate/`).
+- Контент (цифры, тексты, письма, цитаты) правится в `src/mediakit_content.py`, вёрстка в `src/mediakit_template.html`, графика генерируется в `src/build_mediakit.py`.
+- Пересобрать: `uv run --with playwright python src/build_mediakit.py` (SVG, PNG, ZIP «Скачать всё»; ZIP в git не кладём).
+- Выложить (только по «деплой» Лёва): `src/deploy_mediakit.sh`.
+- Цифры = канон на дату `UPDATED`. Новые цифры о компании сначала сюда, потом в письма и на сайт.
+
 ## Где уже применено
 
 - АКБ (GG-Product-Mentorship-AKB): на дев-стенде https://hub-dev.global-generations-edu.com ветка `exp/brand-v2` (шапка с логотипом, фавикон, вход, фон). Прод АКБ пока с текстовым заголовком «АКБ Global Generation».

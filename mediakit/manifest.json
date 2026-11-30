@@ -1,0 +1,105 @@
+{
+ "updated": "30.11.2026",
+ "assets": {
+  "logos": [
+   {
+    "svg": "logo/global-generation-logo-navy.svg",
+    "png": "logo/global-generation-logo-navy.png"
+   },
+   {
+    "svg": "logo/global-generation-logo-white.svg",
+    "png": "logo/global-generation-logo-white.png"
+   },
+   {
+    "svg": "logo/global-generation-mark.svg",
+    "png": "logo/global-generation-mark.png"
+   }
+  ],
+  "icons": [
+   {
+    "svg": "logo/global-generation-app-icon.svg",
+    "png": "logo/global-generation-app-icon.png"
+   }
+  ],
+  "cobrand": [
+   {
+    "svg": "cobrand/lockup-ru-light.svg",
+    "png": "cobrand/lockup-ru-light.png"
+   },
+   {
+    "svg": "cobrand/lockup-ru-dark.svg",
+    "png": "cobrand/lockup-ru-dark.png"
+   },
+   {
+    "svg": "cobrand/lockup-en-light.svg",
+    "png": "cobrand/lockup-en-light.png"
+   },
+   {
+    "svg": "cobrand/lockup-en-dark.svg",
+    "png": "cobrand/lockup-en-dark.png"
+   }
+  ],
+  "badges": [
+   {
+    "svg": "cobrand/badge-ru-light.svg",
+    "png": "cobrand/badge-ru-light.png"
+   },
+   {
+    "svg": "cobrand/badge-ru-dark.svg",
+    "png": "cobrand/badge-ru-dark.png"
+   },
+   {
+    "svg": "cobrand/badge-en-light.svg",
+    "png": "cobrand/badge-en-light.png"
+   },
+   {
+    "svg": "cobrand/badge-en-dark.svg",
+    "png": "cobrand/badge-en-dark.png"
+   }
+  ],
+  "templates": [
+   {
+    "svg": "templates/post-ru.svg",
+    "png": "templates/post-ru.png"
+   },
+   {
+    "svg": "templates/story-ru.svg",
+    "png": "templates/story-ru.png"
+   },
+   {
+    "svg": "templates/slide-ru.svg",
+    "png": "templates/slide-ru.png"
+   },
+   {
+    "svg": "templates/og-ru.svg",
+    "png": "templates/og-ru.png"
+   },
+   {
+    "svg": "templates/post-en.svg",
+    "png": "templates/post-en.png"
+   },
+   {
+    "svg": "templates/story-en.svg",
+    "png": "templates/story-en.png"
+   },
+   {
+    "svg": "templates/slide-en.svg",
+    "png": "templates/slide-en.png"
+   },
+   {
+    "svg": "templates/og-en.svg",
+    "png": "templates/og-en.png"
+   }
+  ],
+  "backgrounds": [
+   {
+    "svg": "graphics/background-navy.svg",
+    "png": "graphics/background-navy.png"
+   },
+   {
+    "svg": "graphics/background-light.svg",
+    "png": "graphics/background-light.png"
+   }
+  ]
+ }
+}
