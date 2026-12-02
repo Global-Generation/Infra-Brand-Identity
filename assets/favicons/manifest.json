@@ -85,23 +85,6 @@
   "bg": "#2A5F9E > #1C3F7A"
  },
  {
-  "key": "notetaker",
-  "name": "Слоты (Availability)",
-  "host": "slots.global-generations.com",
-  "repo": "Infra-Availability",
-  "family": "client",
-  "favicon": "assets/favicons/notetaker.svg",
-  "png": {
-   "32": "assets/favicons/png/notetaker-32.png",
-   "180": "assets/favicons/png/notetaker-180.png",
-   "192": "assets/favicons/png/notetaker-192.png",
-   "512": "assets/favicons/png/notetaker-512.png"
-  },
-  "ico": "assets/favicons/ico/notetaker.ico",
-  "icon": null,
-  "bg": "#5AB0D8 > #2A82B5"
- },
- {
   "key": "careers",
   "name": "Вакансии",
   "host": "careers.*",

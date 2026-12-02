@@ -26,7 +26,6 @@ PAGES = [
     ("blog", "https://global-generations.com/blog"),
     ("careers", "https://global-generations.com/careers"),
     ("merch", "https://global-generations.com/merch"),
-    ("slots", "https://slots.global-generations.com/"),
     ("apply", "https://apply.global-generations-edu.com/"),
     ("students", "https://students.global-generations-edu.com/"),
     ("japan", "https://japan.global-generations-edu.com/"),

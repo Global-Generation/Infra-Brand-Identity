@@ -689,7 +689,7 @@ FINAL_FN = family_v3("blues", "sky")  # утверждено 07.10: клиент
 # ---------- 08.10: все сайты GG (не Aura), раскладка = каталог levauth ----------
 
 CLIENT_BG["blues"].update({
-    "notetaker": ("#5AB0D8", "#2A82B5"), "careers": ("#6C8DB8", "#34557F"), "covers": ("#7FA7E6", "#4A74C9"),
+    "careers": ("#6C8DB8", "#34557F"), "covers": ("#7FA7E6", "#4A74C9"),
     "merch": ("#3E7FC2", "#1F558F"), "anel": ("#4D9BBF", "#23698C"), "task": ("#5F7FA0", "#2C4A6B"),
     "demoitaly": ("#4B8FD6", "#2F6BB0"),
 })
@@ -699,7 +699,6 @@ SITES = [
     ("portal", "Студенческий портал + демо США", "students.*, demo.*", "client", "GG-Product-Mentorship-Portal", "ok: выкачен 08.10"),
     ("apply", "Анкета", "apply.*", "client", "GG-LeadGen-Consultation-Prep", "ok в админке, проверить публичную страницу"),
     ("deck", "Презентация клиенту", "apply.*/d/", "client", "GG-LeadGen-Consultation-Prep", "ok: выкачен 08.10"),
-    ("notetaker", "Слоты (Availability)", "slots.global-generations.com", "client", "Infra-Availability", "фавикон сайта без своего фона"),
     ("careers", "Вакансии", "careers.*", "client", "GG-Ops-HR", "нет фавикона (битая ссылка)"),
     ("covers", "Конкурс обложек", "covers.*", "client", "найти (CloudFront)", "нет фавикона"),
     ("merch", "Мерч", "merch.*", "client", "Web-Merch-Store", "фавикон сайта без своего фона"),
@@ -742,7 +741,7 @@ def all_cards(v):
               ("root", "Страницы входа", "фавикон сайта как есть, без иконок над заголовком")]
     out = []
     pinned = ["root", "akb", "legal"]
-    tabs = [("site", "Global Generation"), ("notetaker", "Слоты"), ("production", "Продакшн"),
+    tabs = [("site", "Global Generation"), ("production", "Продакшн"),
             ("studio", "Фабрика роликов"), ("youtube", "YouTube-трекер"), ("careers", "Вакансии"), ("paid", "Paid")]
     out.append(f'<div class="card"><h3>Во вкладках Chrome <span>новые сайты вперемешку с уже выкаченными, 16 px</span></h3>'
                f'{chrome(v, False, pinned, tabs)}{chrome(v, True, pinned, tabs)}</div>')

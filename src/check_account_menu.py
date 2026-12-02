@@ -181,7 +181,7 @@ PNG = make_png()
 # the services of GG ID with the titles and icons of the cabinet «Мои сервисы» (the hub: cabinet/catalog.js), in the four groups of 15.10.2026
 SERVICE_BASE = [
     ('akb', 'АКБ', 'briefcase'), ('mentor-cabinet', 'Кабинет ментора', 'graduation-cap'), ('mentor-report', 'Квартальный отчёт', 'clipboard-list'),
-    ('consultation-intake', 'Консультации', 'messages-square'), ('gg-notetaker', 'Слоты (Availability)', 'mic'), ('merch-store', 'Мерч', 'shopping-bag'),
+    ('consultation-intake', 'Консультации', 'messages-square'), ('meet', 'GG Meet', 'video'), ('merch-store', 'Мерч', 'shopping-bag'),
     ('hr', 'Найм', 'user-plus'), ('onboarding-hub', 'Онбординг', 'map'),
     ('production', 'Production', 'clapperboard'), ('video-factory', 'Видеофабрика', 'film'), ('ai-teleprompter', 'Телесуфлёр', 'scroll-text'), ('yt', 'YouTube-трекер', 'youtube'),
 ]
@@ -786,7 +786,7 @@ def listing(b):
     check('services', 'every service of the answer is a row, in the order of the answer', [r['title'] for r in rows] == [x['title'] for x in want], [r['title'] for r in rows])
     check('services', 'one click goes straight into the service: the row is a link to its address', [r['href'] for r in rows] == [x['url'] for x in want], [r['href'] for r in rows][:3])
     check('services', 'every row has an icon tile with the light gradient of the kit (rule 4a)', all(r['icon'] and 'linear-gradient' in r['tile'] and '143, 186, 221' in r['tile'] for r in rows), rows[0])
-    check('services', 'the icons of the cabinet are drawn (not the grid of an unknown name): briefcase, graduation-cap, clipboard-list, messages-square, mic, shopping-bag, user-plus, map, clapperboard, film, scroll-text, youtube',
+    check('services', 'the icons of the cabinet are drawn (not the grid of an unknown name): briefcase, graduation-cap, clipboard-list, messages-square, video, shopping-bag, user-plus, map, clapperboard, film, scroll-text, youtube',
           not any(r['grid'] for r in rows), [r['key'] for r in rows if r['grid']])
     cur = [r for r in rows if r['current']]
     check('services', 'the service the page is in (currentKey) is marked: aria-current and the words «Вы здесь», and only it', len(cur) == 1 and cur[0]['key'] == 'akb' and cur[0]['meta'] == 'Вы здесь', cur)
