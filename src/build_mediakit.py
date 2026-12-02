@@ -35,7 +35,7 @@ SFG, MFG, BORDER = "#334155", "#64748b", "#e2e8f0"
 # короткое имя сервиса рядом с логотипом (ключи = assets/favicons/manifest.json)
 SVC_SHORT = {
     "akb": "АКБ", "pulse": "Пульс", "cabinet": "Кабинет ментора", "portal": "Студенческий портал", "apply": "Анкета",
-    "deck": "Презентация", "notetaker": "Слоты", "careers": "Вакансии", "covers": "Конкурс обложек", "merch": "Мерч",
+    "deck": "Презентация", "careers": "Вакансии", "covers": "Конкурс обложек", "merch": "Мерч",
     "task": "Тестовое задание", "legal": "Юротдел", "accounting": "Бухгалтерия", "onboarding": "Онбординг",
     "reporter": "Репортер", "levauth": "Сервисы", "strategy": "Стратегия", "llm": "LLM-расходы", "production": "Продакшн",
     "studio": "Студия", "scripts": "Horizontal Scripts", "youtube": "YouTube-трекер", "infracost": "Инфра-косты",
@@ -66,8 +66,6 @@ PRODUCTS = [
      ("Карта студента: задания ментора, сроки, вузы и материалы", "Student map: mentor tasks, deadlines, universities and materials")),
     ("japan", "Порталы стран", "Country portals", "japan.global-generations-edu.com и ещё 15", ("Продукт", "Product"),
      ("16 порталов: Япония, Великобритания, Канада, Франция, Германия и другие", "16 portals: Japan, UK, Canada, France, Germany and more")),
-    ("slots", "Запись к ментору", "Mentor booking", "slots.global-generations.com", ("Продукт", "Product"),
-     ("Студенты записываются к своему ментору", "Students book sessions with their mentor")),
     ("apply", "Анкета перед встречей", "Pre-meeting form", "apply.global-generations-edu.com", ("Продукт", "Product"),
      ("Анкета, чтобы ментор пришёл на первую встречу с готовым планом", "A form so the mentor comes to the first call with a plan")),
     ("careers", "Вакансии", "Careers", "global-generations.com/careers", ("Команда", "Team"),
