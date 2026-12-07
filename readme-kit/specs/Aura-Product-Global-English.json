@@ -1,0 +1,10 @@
+{
+ "title": "Global English",
+ "tagline": "Разговорный английский с ИИ-коучем в реальном времени: говоришь вслух, коуч отвечает голосом и поправляет ошибки по ходу разговора. Продукт Aura, рабочее название.",
+ "badges": [
+  {"label": "HTML/JS", "message": "без сборки", "color": "F7DF1E", "logo": "javascript"},
+  {"label": "Gemini", "message": "Live API", "color": "4285F4", "logo": "googlegemini"},
+  {"label": "AWS", "message": "Lambda", "color": "FF9900", "logo": "amazonwebservices"}
+ ],
+ "card_tagline": "Разговорный английский с ИИ-коучем голосом в реальном времени, исправления по ходу разговора. Демо, бренд Aura."
+}
