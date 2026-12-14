@@ -1,0 +1,26 @@
+{
+ "title": "Репутация",
+ "tagline": "Отзывы и упоминания GG в интернете: Яндекс и Google Карты, YouTube, Ответы Mail.ru, irecommend. Всё новое сразу в чат «GG · Репутация».",
+ "body": "replace",
+ "body_md": "Репутация Global Generation: каждый новый отзыв и упоминание GG в интернете, хорошее и плохое, сразу приходит в Telegram-чат **«GG · Репутация»** от бота **@AMOCRMGG_BOT** («Джи-джи»). На плохое бот пишет черновик ответа, публикуем только после ОК Лёва.\n\n## Что где\n\n| Что | Где |\n|---|---|\n| Монитор отзывов и упоминаний | [`review-monitor/`](review-monitor) (код, установка, все правила) |\n| Чат | Telegram «GG · Репутация» (`-1005884968987`), Лёв владелец, бот админ |\n| Сбор новых отзывов (истории после консультаций) | репо [`GG-Marketing-Reviews`](https://github.com/Global-Generation/GG-Marketing-Reviews), трекер ответов [`Ops-Scheduled-Jobs/stories-tracker`](https://github.com/Global-Generation/Ops-Scheduled-Jobs/tree/main/stories-tracker), его сводка тоже в этом чате |\n| PR, СМИ, Forbes | репо [`GG-Marketing-Credibility`](https://github.com/Global-Generation/GG-Marketing-Credibility) |\n\n## Что отслеживаем\n\n| Площадка | Как часто |\n|---|---|\n| Яндекс Карты (через московский сервер) | 30 мин |\n| Google Карты | 60 мин |\n| Ответы Mail.ru | 30 мин |\n| YouTube: комментарии на наших каналах | 30 мин |\n| YouTube: чужие ролики про GG и комментарии под ними | 3 ч |\n| YouTube: ролики про Алису Саксон, сводка по понедельникам | раз в сутки |\n| irecommend | 6 ч |\n\nНе следим (проверено 07.12.2026, причины в [`review-monitor/README.md`](review-monitor/README.md)): 2ГИС и Отзовик (карточек GG нет), Telegram-каналы, VK.\n\n## Как устроено\n\n- EC2 18.211.149.64, systemd `review-monitor.timer` каждые 30 минут, у каждой площадки свой интервал внутри скрипта.\n- Тон и черновик ответа пишет модель (OpenRouter, свой ключ `gg-review-monitor` с капом $5 в месяц).\n- Установка и обновление с мака: `sh review-monitor/install.sh` из корня клона.\n- До 14.12.2026 код жил в `Ops-Scheduled-Jobs/review-monitor`, сообщения шли Лёву в личку.\n",
+ "badges": [
+  {
+   "label": "Python",
+   "message": "Playwright",
+   "color": "3776AB",
+   "logo": "python"
+  },
+  {
+   "label": "Telegram",
+   "message": "GG · Репутация",
+   "color": "26A5E4",
+   "logo": "telegram"
+  },
+  {
+   "label": "AWS",
+   "message": "EC2",
+   "color": "FF9900",
+   "logo": "amazonwebservices"
+  }
+ ]
+}
