@@ -1,0 +1,33 @@
+{
+ "brand": "aura",
+ "title": "Aura WA Gateway",
+ "tagline": "Свой шлюз WhatsApp для AuraCRM: номер подключается как связанное устройство, CRM говорит с ним на языке Wazzup v3.",
+ "body": "replace",
+ "body_md": "Шлюз WhatsApp на Baileys (протокол WhatsApp Web). Номер подключается к нему как ещё одно связанное устройство, по QR или коду по номеру. AuraCRM ходит в шлюз тем же API, что в Wazzup24, а шлюз шлёт ей вебхук в формате Wazzup, поэтому в CRM меняется только адрес линии. Номера на официальном WABA (основная линия GG) остаются на Wazzup.\n\n## Что умеет\n\n- Входящие и исходящие: текст, фото, видео, аудио, документы, стикеры, контакты, геолокация, ответ на сообщение, пропущенные звонки.\n- Сообщения, отправленные с телефона, приходят в CRM эхом (`isEcho`), правки и удаления с обеих сторон.\n- Галочки: отправлено, доставлено, прочитано, ошибка.\n- Состояние линии (`channelsUpdates`): отвязка номера (`qridle`), вход в другом месте (`openElsewhere`), бан (`unauthorized`). На них срабатывают алерты линий CRM.\n- Защита номера: пауза между отправками, потолок новых чатов в сутки (по умолчанию 30), проверка блокировки WhatsApp на первые сообщения.\n- Режим тени: линия только принимает и пишет журнал без текстов (`wa_journal`), для сверки с Wazzup перед переездом.\n- Повтор отправки с тем же `crmMessageId` за 60 секунд не уходит второй раз: шлюз отвечает id первой отправки.\n\n## API\n\nКлюч `Authorization: Bearer <API_KEY>`. Ошибки в форме Wazzup `{error, description}`.\n\n| Метод | Путь | Что делает |\n|---|---|---|\n| POST | `/v3/message` | Отправка: `channelId`, `chatType: whatsapp`, `chatId`, `text` или `contentUri`, `refMessageId`, `crmMessageId` |\n| PATCH / DELETE | `/v3/message/{id}` | Правка текста, удаление у всех |\n| GET | `/v3/channels` | Линии: `channelId`, `plainId`, `transport: whatsapp`, `state` |\n| GET / PATCH | `/v3/webhooks` | Адрес вебхука CRM (`webhooksUri`, при смене проверочный `{test:true}`) |\n| GET | `/v3/channels/{id}/qr` | QR для подключения номера (data URL) |\n| POST | `/v3/channels/{id}/pairing-code` | Код подключения по номеру телефона, без камеры |\n| GET | `/media/{id}` | Входящий файл по подписанной ссылке (7 дней), CRM копирует его к себе |\n| GET | `/health` | Состояние линий и очередь вебхука |\n\nВебхук уходит с заголовком `x-wazzup-secret`, через очередь в Postgres: CRM недоступна, сообщения ждут и уходят по порядку. Отказ, который повтор не исправит (4xx кроме 401, 408, 429), после 20 попыток откладывается с отметкой `failed_at` и не держит очередь.\n\n## Настройки\n\nПеременные окружения (на products-хосте: SecureString `/gg/products/env/wa-gateway`):\n\n| Переменная | Что это |\n|---|---|\n| `DATABASE_URL` | Своя база в Postgres products-хоста |\n| `API_KEY` | Ключ, с которым ходит CRM |\n| `WEBHOOK_SECRET` | Секрет вебхука в CRM |\n| `WEBHOOK_URI` | Адрес вебхука по умолчанию, пока CRM не задала свой |\n| `PUBLIC_BASE` | Внешний адрес шлюза для ссылок на файлы |\n| `MEDIA_KEY` | Ключ подписи ссылок на файлы |\n| `LINES` | JSON `[{\"channelId\":\"...\",\"label\":\"8981\",\"shadow\":true}]` |\n| `PACE_MS`, `NEW_CHATS_PER_DAY` | Пауза между отправками (2500) и потолок новых чатов в сутки (30) |\n| `MEDIA_FETCH_HOSTS` | Откуда можно брать файлы на отправку, точные хосты (`crm.aura-ecosystem.com,crm-dev.aura-ecosystem.com`) |\n| `WEBHOOK_HOSTS` | Куда может вести вебхук (те же хосты CRM) |\n\n## Устройство\n\n- `src/line.ts` линия WhatsApp, `src/shape.ts` перевод в формат Wazzup, `src/auth-store.ts` ключи устройства в Postgres, `src/outbox.ts` очередь вебхука, `src/media.ts` файлы, `src/http.ts` API.\n- Таблицы создаются при старте: `wa_auth`, `wa_message`, `wa_chat`, `wa_media`, `wa_outbox`, `wa_journal`, `wa_setting`. Ночной бэкап products-хоста их покрывает.\n- Логи по одной JSON-строке без текстов сообщений и номеров.\n\n## Разработка\n\n```bash\nnpm ci\nnpm test        # контракт: вывод шлюза читает парсер CRM, если рядом клон Aura-LeadGen-CRM (или CRM_DIR)\nnpm run build\n```\n\nДеплой: пуш в `main` собирает образ и кладёт его в ECR `aura-wa-gateway:latest`, products-хост перезапускает контейнер сам.\n",
+ "badges": [
+  {
+   "label": "Node.js",
+   "message": "22",
+   "color": "339933",
+   "logo": "nodedotjs"
+  },
+  {
+   "label": "Baileys",
+   "message": "7",
+   "color": "25D366",
+   "logo": "whatsapp"
+  },
+  {
+   "label": "PostgreSQL",
+   "message": "products host",
+   "color": "4169E1",
+   "logo": "postgresql"
+  },
+  {
+   "label": "AWS",
+   "message": "EC2 Docker",
+   "color": "FF9900",
+   "logo": "amazonwebservices"
+  }
+ ]
+}
