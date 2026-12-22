@@ -1,0 +1,32 @@
+{
+ "title": "Aura Observability",
+ "tagline": "Здоровье, ошибки и тревоги платформы Aura и сайтов Global Generation, включая доступность из России.",
+ "body": "replace",
+ "body_md": "Наблюдаемость платформы Aura и сайтов Global Generation в одном месте: живы ли сервисы, что сломалось, кто виноват и открывается ли всё из России. Только чтение, без базы данных: каждая страница читает AWS вживую.\n\nОткрыть: [observability.aura-ecosystem.com](https://observability.aura-ecosystem.com) (вход через Aura ID, роль `observability_viewer`; карточка в «Мои сервисы» и вкладка «Мониторинг» в Aura Admin).\n\n## Страницы\n\n| Страница | Что показывает |\n|---|---|\n| Обзор | Плитки сервисов и вердикты: «Настоящая проблема», «Нужен взгляд», «Плановое» |\n| Тревоги | Все тревоги CloudWatch, история, что делать по каждой |\n| DLQ | Очереди недоставленных сообщений: повторить, удалить, отложить |\n| Запросы | Трафик через WAF по хостам и путям |\n| Сервисы | Ошибки, задержки и выкатки каждого сервиса |\n| Логи | Поиск по логам через белый список полей |\n| Изменения | Деплои и окна работ на одной ленте |\n| Нагрузочные тесты | Запуск и отчёты |\n| SLO | Цели доступности и бюджет ошибок |\n| Россия | Проверки из домашних сетей РФ (Globalping) и полная загрузка с коробок в Москве и СПб |\n| Сайты GG | 96 адресов Global Generation, проверка раз в минуту |\n| Продукты GG | Ошибки контейнеров на сервере продуктов |\n| Безопасность | GuardDuty и WAF |\n\n## Как устроено\n\nТри Lambda из одного ZIP (arm64, Python 3.12):\n\n- `gg-platform-observability` - веб-приложение (FastAPI + Mangum) за REST API и WAF.\n- `gg-platform-observability-probe` - робот раз в минуту: сайты, Россия, сертификаты; пишет метрики в CloudWatch.\n- `gg-platform-edge-requests` - разбор логов WAF в поток Firehose.\n\nТревоги, роли и расписания живут в [Aura-Infra-IaC](https://github.com/Global-Generation/Aura-Infra-IaC) (`environments/platform/observability*.tf`). Скрипт полной загрузки для российских коробок: [`ru-box/`](ru-box).\n\nПолное описание: [`docs/observability.md`](docs/observability.md).\n\n## Что взято из Aura-Core\n\n- `vendor/platform_log` - логи и коды ошибок; `vendor/edge_known_paths` - список известных путей всех хостов Aura.\n- `vendor/aura-id` - меню аккаунта и оболочка Aura ID, страницы несут их байт в байт.\n\nВерсия Core в `vendor/CORE_SHA`. После правки этих мест в Core: `scripts/sync-core.sh <путь к Aura-Core>` и PR.\n\n## Тесты и выкатка\n\n```bash\nuv venv -p 3.12 .test-venv\nVIRTUAL_ENV=.test-venv uv pip install pytest uvicorn -r lambda-requirements.txt\nVIRTUAL_ENV=.test-venv uv pip install --no-deps -e .\n.test-venv/bin/python -m pytest tests -q\n.test-venv/bin/python tests/preview.py   # предпросмотр на синтетике: http://127.0.0.1:8765/\n```\n\nCI ([`.github/workflows/observability.yml`](.github/workflows/observability.yml)) гоняет тесты на каждом PR, собирает воспроизводимый ZIP и на `main` выкатывает его ролью `gg-observability-deploy` с проверкой `/health`.\n",
+ "badges": [
+  {
+   "label": "Python",
+   "message": "3.12",
+   "color": "3776AB",
+   "logo": "python"
+  },
+  {
+   "label": "FastAPI",
+   "message": "Mangum",
+   "color": "009688",
+   "logo": "fastapi"
+  },
+  {
+   "label": "AWS",
+   "message": "Lambda us-east-1",
+   "color": "FF9900",
+   "logo": "amazonwebservices"
+  },
+  {
+   "label": "Prod",
+   "message": "observability.aura-ecosystem.com",
+   "color": "13445d",
+   "href": "https://observability.aura-ecosystem.com"
+  }
+ ]
+}
