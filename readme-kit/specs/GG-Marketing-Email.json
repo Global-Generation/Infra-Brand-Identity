@@ -1,0 +1,10 @@
+{
+ "title": "Email-маркетинг",
+ "tagline": "Email-маркетинг Global Generation: какие письма шлём, сегменты лидов, цепочки по стране, ступени, сроку и бюджету, стандарты канала.",
+ "badges": [
+  {"label": "Resend", "message": "email", "color": "000000", "logo": "resend"},
+  {"label": "AuraCRM", "message": "сегменты", "color": "2563EB"}
+ ],
+ "body": "replace",
+ "body_md": "Канал email-маркетинга GG. Хозяин канала в карте маркетинга ([GG-Marketing-Hub](https://github.com/Global-Generation/GG-Marketing-Hub) `CHANNELS.md`): что уходит сейчас, какие сегменты лидов есть в AuraCRM, какие цепочки писем строим и по каким нормам. Образец системы: email SAT (`Aura-Product-SAT`, скилл `sat-email-templates`).\n\n## Что где\n\n| Файл | Что внутри |\n|---|---|\n| [`INVENTORY.md`](INVENTORY.md) | Все письма GG на 21.12.2026: триггер, кому, от кого, где код, цифры, риски |\n| [`SYSTEM.md`](SYSTEM.md) | Предложение системы: сегменты, цепочки, контент блога, вузов и рейтингов, частота, Россия, 152-ФЗ, метрики, фазы, вопросы Лёву |\n| [`STANDARDS.md`](STANDARDS.md) | Нормы канала EM1-EM12 |\n| [`registry/flows.json`](registry/flows.json) | Каталог писем и цепочек (живые, выключенные, ручные, план) |\n| [`registry/segments.json`](registry/segments.json) | Оси сегментов и поля AuraCRM, покрытие почтой |\n\n## Как устроено\n\n- Письма уходят через Resend. Автопилот (приветствие и дайджест) и админка рассылок сейчас живут в Lambda `gg-comms` репо [Web-Main-Site](https://github.com/Global-Generation/Web-Main-Site).\n- Решения по каналу пишутся в `DECISIONS.md` хаба маркетинга. Пока решения нет, предложение из `SYSTEM.md` не включается.\n- Любая рассылка и включение цепочки = два ОК Лёва: текст и слово «запускай рассылку <название>» (норма EM1).\n- 99% получателей в России: в письме только хосты, которые открываются из РФ (норма EM2).\n\n## Секреты\n\nКлючи Resend и их хозяева: `Infra-API-Keys/docs/KEY-MAP.md`. Значений в репо нет."
+}
