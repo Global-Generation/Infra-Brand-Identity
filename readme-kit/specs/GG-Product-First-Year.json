@@ -1,0 +1,10 @@
+{
+ "title": "После поступления",
+ "tagline": "Пакет «Первый год» для поступивших: разбор офферов и грант, оплата вуза из России через партнёра, виза, жильё и ментор-студент на первый семестр.",
+ "body": "replace",
+ "body_md": "Продукт GG для семей, которые получили оффер: от письма из вуза до конца первого семестра. Входит в полное сопровождение и Premium, остальным отдельный пакет. Запуск к 15.03.2027. Решения Лёва и рамки: [`PLAN.md`](PLAN.md).\n\n## Что в репо\n\n| Файл | Что внутри |\n|---|---|\n| [`docs/PACKAGE.md`](docs/PACKAGE.md) | состав пакета: 10 шагов, для кого, цели |\n| [`docs/PROCESS.md`](docs/PROCESS.md) | кто ведёт и чек-листы по неделям от оффера до конца семестра, отличия США, UK, Италии |\n| [`docs/PRICING.md`](docs/PRICING.md) | цена с обоснованием и варианты |\n| [`docs/PARTNERS.md`](docs/PARTNERS.md) | платёжные агенты, визы, жильё: кандидаты, условия, реферальная схема, источники |\n| [`docs/LEGAL-QUESTIONS.md`](docs/LEGAL-QUESTIONS.md) | вопросы юристу: валютный контроль, 115-ФЗ, санкции, ПДн |\n| [`content/landing-copy.md`](content/landing-copy.md) | тексты лендинга `/posle-postupleniya` на global-generations.com |\n| [`content/lead-magnet-offer-checklist.md`](content/lead-magnet-offer-checklist.md) | лид-магнит «Получил оффер, что дальше» |\n| [`drafts/partner-requests.md`](drafts/partner-requests.md) | черновики запросов партнёрам (отправка только после ОК Лёва) |\n| [`design/landing.html`](design/landing.html) | мок лендинга до кода |\n\n## Где живёт на сайте\n\nЛендинг и лид-магнит собираются в `Web-Main-Site` (нормы P1-P9), стена контакта общая с тестами уровня (`GG-Product-Level-Tests`), лид в CRM Aura через канал форм сайта с `source=first-year`. Клиенты из РФ: всё проверяется с RU-зеркал.\n",
+ "badges": [
+  {"label": "Продукт", "message": "GG", "color": "407BFF"},
+  {"label": "Запуск", "message": "март 2027", "color": "12284C"}
+ ]
+}
