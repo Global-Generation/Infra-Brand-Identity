@@ -1,0 +1,11 @@
+{
+ "title": "Проверь свой уровень",
+ "tagline": "Бесплатные тесты уровня на global-generations.com/test: английский по шкале DET, IELTS и SAT за 10-12 минут без регистрации, балл сразу, разбор и список вузов за контакт.",
+ "body": "replace",
+ "body_md": "Тесты уровня для клиентов Global Generation: английский (шкала DET 10-160 и CEFR A1-C2), IELTS (band) и SAT (из 1600). Проходятся на сайте без регистрации за 10-12 минут, около 25 заданий. Балл показывается сразу, за контакт (Telegram или телефон) человек получает разбор по навыкам, PDF и список вузов из 783 карточек сайта, куда хватает балла. Лид уходит в CRM Aura с `source=test`.\n\nGlobal Generation, официальный партнёр Duolingo English Test. Оценка по шкале DET, не официальный результат. Задания свои, в формате DET.\n\n## Как устроено\n\n- Движок на клиенте (React, static export сайта), банк заданий в JSON, без внешних хостов в браузере: всё открывается с RU-зеркал сайта.\n- Папки репо повторяют пути Web-Main-Site и зеркалятся в сайт через `build/scripts/type-mirror.sh tests` (lock `tests.lock`). Правки страниц тестов делаются здесь, не в сайте.\n- Формат банка и шкал: [`docs/FORMAT.md`](docs/FORMAT.md). План и решения: [`PLAN.md`](PLAN.md).\n\n## Раскладка\n\n| Путь | Что |\n|---|---|\n| `source/app/test/` | хаб `/test` и страницы `/test/english`, `/test/ielts`, `/test/sat` |\n| `source/app/test/_engine/` | общий движок: таймер, рендер заданий, результат, стена контакта, лид |\n| `source/app/test/<test>/bank.json` | банк заданий теста |\n| `source/app/test/<test>/score.ts` | перевод сырых баллов в шкалу |\n| `source/public/test-assets/` | аудио, картинки, виджет для встройки по сайту, требования вузов |\n| `docs/` | формат, калибровка шкал с источниками |\n| `scripts/` | проверка банка, сборка требований вузов |\n\n## Проверка\n\n```bash\nnode scripts/validate-bank.mjs english\n```\n\nВыкатка вместе с сайтом: PR сюда, затем обновление зеркала в Web-Main-Site, Dev-стенд, прод по слову «деплой».\n",
+ "badges": [
+  {"label": "Next.js", "message": "static export", "color": "000000", "logo": "nextdotjs"},
+  {"label": "React", "message": "client", "color": "087EA4", "logo": "react"},
+  {"label": "Prod", "message": "global-generations.com/test", "color": "13445d", "href": "https://global-generations.com/test"}
+ ]
+}
