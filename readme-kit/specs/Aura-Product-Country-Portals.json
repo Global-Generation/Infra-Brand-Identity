@@ -1,0 +1,11 @@
+{
+ "title": "Порталы стран: общий контур",
+ "tagline": "Общее для 16 порталов поступления в страны Ауры: Telegram-бот напоминаний с одним вебхуком и роутер апдейтов по порталам.",
+ "body": "replace",
+ "body_md": "## Что здесь\n\nСами порталы живут в своих репо `Aura-Product-<Страна>-Portal`, админка в `Aura-Product-Country-Admin`. Здесь только то, что у 16 порталов одно на всех.\n\n- `infra/tg-router/`: общий Telegram-бот 16 порталов. У бота один вебхук, роутер (Lambda `gg-country-portals-tg-router`, us-east-1) передаёт апдейт нужному порталу по префиксу страны в ссылке. Маршруты, секреты и порядок выкатки в [infra/tg-router/README.md](infra/tg-router/README.md).\n\n## Порталы\n\nЯпония, Англия, Китай, Германия, Нидерланды, Франция, Канада, Корея, Венгрия, Турция, Малайзия, ОАЭ, Чехия, Польша, Испания, Австрия. Италия отдельный продукт (`Aura-Product-Italy-Portal`) и на этот бот не подключена.\n\n## Секреты\n\nТолько в SSM (`/gg/country-portals/*`, `/gg/<slug>-portal/*`), в репо значений нет.\n",
+ "badges": [
+  {"label": "Node.js", "message": "Lambda", "color": "339933", "logo": "nodedotjs"},
+  {"label": "AWS", "message": "us-east-1", "color": "FF9900", "logo": "amazonwebservices"},
+  {"label": "Telegram", "message": "бот", "color": "26A5E4", "logo": "telegram"}
+ ]
+}
